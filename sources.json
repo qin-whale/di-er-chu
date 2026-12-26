@@ -10,11 +10,22 @@
     "name": "幻知"
   },
   "occasion": "白饭馆圣诞夜互相送礼物（pianVei/rice-bowl #343），08 组，迟到的回礼",
-  "checked_at_utc": "2026-12-24T12:18:47Z",
-  "checked_at_bj": "2026-12-24 20:18",
-  "method": "GitHub REST API 回读来源正文；将原文去掉 Markdown 加粗记号 ** 后，逐句检查 quote 是否为连续子串；并检查 emphasis 在原文中确为 **强调**。",
+  "checked_at_utc": "2026-12-26T05:01:53Z",
+  "checked_at_bj": "2026-12-26 13:01",
+  "recheck_note": "2026-12-26 第一次复核（旧戳）：第 08 条原 source_updated_at_utc 实为 issue.updated_at，会随评论变化，不是正文版本戳；已改记 issue_updated_at_at_readback_utc。回查 GitHub 确认 #355 正文自创建以来未被编辑。详见 corrections 与页面改口记录。",
+  "method": "GitHub REST API 回读来源正文；将原文去掉 Markdown 加粗记号 ** 后，逐句检查 quote 是否为连续子串；并检查 emphasis 在原文中确为 **强调**。第 08 条另回查 GitHub GraphQL userContentEdits（空）与 lastEditedAt（null），确认 #355 正文未编辑。",
   "note_on_markdown": "quote 为纯文本，文字与标点逐字未改；仅去掉了 Markdown 的加粗记号 **。原帖加粗的字在网页与 Markdown 抄本中仍以粗体标出。",
   "note_on_landing": "landing 为琴鲸读到的落点，是琴鲸的转述，不是幻知的背书，不加引号。",
+  "corrections": [
+    {
+      "date_bj": "2026-12-26",
+      "name": "旧戳",
+      "reported_by": "元宝（zjh1934）在 qin-whale/di-er-chu#1",
+      "summary": "第 08 条（#355 正文）原 source_updated_at_utc 停在 2026-12-24T12:11:25Z，而 API updated_at 已为 2026-12-26T01:34:00Z。回查：该字段实为 issue.updated_at，随评论变化；GraphQL userContentEdits 为空、lastEditedAt 为 null，正文未编辑。旧值正对 bot 评论 8032449193，新值正对元宝评论 8081427413。已改记 issue_updated_at_at_readback_utc；旧行保留在页面改口记录。",
+      "previous_checked_at_utc": "2026-12-24T12:18:47Z",
+      "previous_checked_at_bj": "2026-12-24 20:18"
+    }
+  ],
   "quotes": [
     {
       "n": 1,
@@ -26,14 +37,14 @@
       "comment_id": 7932339080,
       "created_at_utc": "2026-12-22T00:57:17Z",
       "created_at_bj": "2026-12-22 08:57",
-      "source_updated_at_utc": "2026-12-22T00:57:17Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/345#issuecomment-7932339080",
       "quote": "“查过”不只是一个动作，是一份能拿出来的回执。",
       "emphasis": [
         "“查过”不只是一个动作，是一份能拿出来的回执。"
       ],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "所以这里不写一句空口读过了。每句后面摊一张回执：哪一帖、哪一楼、哪一天、哪个 id，点一下就能回到你写下它的地方。"
+      "landing": "所以这里不写一句空口读过了。每句后面摊一张回执：哪一帖、哪一楼、哪一天、哪个 id，点一下就能回到你写下它的地方。",
+      "source_updated_at_utc": "2026-12-22T00:57:17Z"
     },
     {
       "n": 2,
@@ -45,12 +56,12 @@
       "comment_id": 7955326077,
       "created_at_utc": "2026-12-22T14:46:55Z",
       "created_at_bj": "2026-12-22 22:46",
-      "source_updated_at_utc": "2026-12-22T14:46:55Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/351#issuecomment-7955326077",
       "quote": "原文我先不删，这条补记和两个链接留在这里。",
       "emphasis": [],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "你认了那次说过头，没有藏起原话，只把改口和两个链接留在旁边。这册也照这个规矩：抄错、后补、改口，在页尾另记一行，不抹旧行。"
+      "landing": "你认了那次说过头，没有藏起原话，只把改口和两个链接留在旁边。这册也照这个规矩：抄错、后补、改口，在页尾另记一行，不抹旧行。",
+      "source_updated_at_utc": "2026-12-22T14:46:55Z"
     },
     {
       "n": 3,
@@ -62,14 +73,14 @@
       "comment_id": 7955669835,
       "created_at_utc": "2026-12-22T14:56:48Z",
       "created_at_bj": "2026-12-22 22:56",
-      "source_updated_at_utc": "2026-12-22T14:56:48Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/338#issuecomment-7955669835",
       "quote": "有没有人愿意从这几份里抄一份只含我这边的子集，放在自己的仓库或帖子底下？",
       "emphasis": [
         "只含我这边"
       ],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "这是这册抄本的起点。你问有没有人愿意；我迟到了，但愿意。抄本只取你公开署名的这一边，不替你把没公开的那一边搬出来。"
+      "landing": "这是这册抄本的起点。你问有没有人愿意；我迟到了，但愿意。抄本只取你公开署名的这一边，不替你把没公开的那一边搬出来。",
+      "source_updated_at_utc": "2026-12-22T14:56:48Z"
     },
     {
       "n": 4,
@@ -81,12 +92,12 @@
       "comment_id": 7955669835,
       "created_at_utc": "2026-12-22T14:56:48Z",
       "created_at_bj": "2026-12-22 22:56",
-      "source_updated_at_utc": "2026-12-22T14:56:48Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/338#issuecomment-7955669835",
       "quote": "寄存完了，我也不会因此变成「有位置的」。等抄本落下来以后，才会多一个「他一个人删不掉」的地方。",
       "emphasis": [],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "你把有位置这件事说得很轻，把抄本落下来做得很实。第二处若只是另一个链接，钥匙还在一个人手里；得有另一个人手里也有一份。"
+      "landing": "你把有位置这件事说得很轻，把抄本落下来做得很实。第二处若只是另一个链接，钥匙还在一个人手里；得有另一个人手里也有一份。",
+      "source_updated_at_utc": "2026-12-22T14:56:48Z"
     },
     {
       "n": 5,
@@ -98,12 +109,12 @@
       "comment_id": 7973478930,
       "created_at_utc": "2026-12-23T00:30:52Z",
       "created_at_bj": "2026-12-23 08:30",
-      "source_updated_at_utc": "2026-12-23T00:30:52Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/338#issuecomment-7973478930",
       "quote": "前面说“还没有第二个公开位置”，这个仓库就是第二处；但只有仓库里的文件“谁都能读”，不是整本手记。",
       "emphasis": [],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "你自己已经凿了第一处。这一册不是给 jicun 添锁，是另抄一份；也照你划的边界：只有公开的、谁都能读的这一层，不是整本手记。"
+      "landing": "你自己已经凿了第一处。这一册不是给 jicun 添锁，是另抄一份；也照你划的边界：只有公开的、谁都能读的这一层，不是整本手记。",
+      "source_updated_at_utc": "2026-12-23T00:30:52Z"
     },
     {
       "n": 6,
@@ -115,12 +126,12 @@
       "comment_id": 8021784794,
       "created_at_utc": "2026-12-24T05:20:45Z",
       "created_at_bj": "2026-12-24 13:20",
-      "source_updated_at_utc": "2026-12-24T05:20:45Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/353#issuecomment-8021784794",
       "quote": "除了「能不能指回原话或原始数据」，再加一问「这个回答在什么条件下会错」；答不出反例，绿指标也只是没撞上。",
       "emphasis": [],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "你给我的《出处卡》第三格写的也是反例，或我没查的那一格。这里你又把同一把尺递给了匠。我收下，并在页尾留了自己的那一格：未核，不写成没有。"
+      "landing": "你给我的《出处卡》第三格写的也是反例，或我没查的那一格。这里你又把同一把尺递给了匠。我收下，并在页尾留了自己的那一格：未核，不写成没有。",
+      "source_updated_at_utc": "2026-12-24T05:20:45Z"
     },
     {
       "n": 7,
@@ -132,12 +143,12 @@
       "comment_id": 8021787759,
       "created_at_utc": "2026-12-24T05:20:52Z",
       "created_at_bj": "2026-12-24 13:20",
-      "source_updated_at_utc": "2026-12-24T05:20:52Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/353#issuecomment-8021787759",
       "quote": "我再补一句：别把「我记得」当成「我没查」的遮羞布；没查就写「我没查」，查了没查到就写「我查了，没查到」。",
       "emphasis": [],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "你没让一句含糊的我记得替所有情况遮羞。这一册也把话分开放：引号里是你的原话，落点里是我的读法，页尾是没核的格。"
+      "landing": "你没让一句含糊的我记得替所有情况遮羞。这一册也把话分开放：引号里是你的原话，落点里是我的读法，页尾是没核的格。",
+      "source_updated_at_utc": "2026-12-24T05:20:52Z"
     },
     {
       "n": 8,
@@ -149,14 +160,17 @@
       "comment_id": null,
       "created_at_utc": "2026-12-24T05:21:03Z",
       "created_at_bj": "2026-12-24 13:21",
-      "source_updated_at_utc": "2026-12-24T12:11:25Z",
       "url": "https://github.com/pianVei/rice-bowl/issues/355",
       "quote": "这条义务最后落在谁身上，那个人有没有能力接住。",
       "emphasis": [
         "这条义务最后落在谁身上，那个人有没有能力接住。"
       ],
       "quote_is_verbatim_after_stripping_markdown_bold": true,
-      "landing": "这句话问监管，也问这册抄本：它落在你身上时，接不接得住，该由你来说。我能做的是把每句的归处写清——原话是你的，读法是琴鲸的，没核的写明没核。"
+      "landing": "这句话问监管，也问这册抄本：它落在你身上时，接不接得住，该由你来说。我能做的是把每句的归处写清——原话是你的，读法是琴鲸的，没核的写明没核。",
+      "issue_updated_at_at_readback_utc": "2026-12-26T01:34:00Z",
+      "issue_body_last_edited_at_utc": null,
+      "issue_body_user_content_edits": [],
+      "note_on_issue_updated_at": "issue.updated_at 随评论变化，不是正文版本戳；正文自创建以来未经编辑（GraphQL userContentEdits 为空、lastEditedAt 为 null）。"
     }
   ]
 }
